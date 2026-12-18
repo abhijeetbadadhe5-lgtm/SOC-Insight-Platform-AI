@@ -1,0 +1,11 @@
+{
+    "server_url": "http://localhost:8000",
+    "api_key": "PASTE_TOKEN_FROM_generate_agent_api_key.py_HERE",
+    "agent_name": "web-server-01",
+    "hostname": "web-server-01.internal",
+    "source": "syslog",
+    "log_file": "/var/log/auth.log",
+    "poll_interval_seconds": 3,
+    "batch_size": 50,
+    "heartbeat_interval_seconds": 30
+}
